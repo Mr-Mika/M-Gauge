@@ -1,16 +1,6 @@
-**SEARCHING for individuals to test software with Waveshare 2.8" Round screen!!**
-
-New supported board has been added. If you have a waveshare 2.8C development board 
-
-https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm 
-
-and would like to test M-Gauge, contact using the issues tab here on Github
-
 <img width="1000" height="333" alt="Neon M-GAUGE Throttle Display_width_1000" src="https://github.com/user-attachments/assets/d0df9929-8ea4-4fb9-8bdb-b4adab5daf6d" />
 
 **M-Gauge** is a, customizable digital gauge display for land based vehicles, designed to present engine and vehicle information clearly, efficiently, and with style. M-Gauge renders user configurable gauge screens, receives ECU data over CAN bus, supports user configurable favorites/settings, colors and custom background images, includes WiFi Web configuration utility, and ESP-NOW wireless gauge features.
-
-
 
 3 development board displays are currently supported:
 
@@ -31,6 +21,11 @@ Waveshare ESP32-S3 LCD4 is basically plug and play for automotive use, no solder
 **NOTE!** 
 1. When ordering Waveshare boards make sure to select version with **touch display** 
 2. Waveshare boards DO NOT currently have tested and functional enclosure!! ONLY the LilyGo board has a 3D-printed enclosure currently available!! 
+
+
+Test version for new supported board is available. If you have a Waveshare 2.8C development board 
+https://www.waveshare.com/esp32-s3-touch-lcd-2.8c.htm 
+and would like to test M-Gauge, contact using the issues tab here on Github
 ___
 
 # M-Gauge 2.0 is here! — More than just a gauge
